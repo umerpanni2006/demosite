@@ -1,13 +1,13 @@
 # Novella: online bookshop
 
-**Name:** YOUR FULL NAME  
-**Roll number:** YOUR ROLL NUMBER  
-**Section:** YOUR SECTION
+**Name:** Muhammad Umer Khan Panni
+**Roll number:** 2602979
+**Section:** 2602979
 
 **Topic:** Novella, an online website to buy books.  
 A small online bookshop with a searchable shelf, a bag that remembers your picks, and a contact form.
 
-**Live site:** https://YOUR-USERNAME.github.io/cs181-website-YOUR-ROLL-NUMBER/
+**Live site:** https://umerpanni2006.github.io/cs181-website-2602979/
 
 ## Features
 - Semantic HTML5 on 4 linked pages, table, lists, form with labels (Weeks 9-10)
