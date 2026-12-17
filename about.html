@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Novella</title>
+  <meta name="description" content="The story behind Novella and how we deliver.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="bar">
+      <a class="logo" href="index.html">Novella</a>
+      <div class="tools">
+        <button class="tool-btn" id="theme-btn" type="button">Dark mode</button>
+        <button class="tool-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      </div>
+      <nav aria-label="Main navigation">
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop <span class="cart-count" id="cart-count">0</span></a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="split">
+      <div>
+        <h1>A small shop with a short shelf</h1>
+        <p class="dropcap">Novella started as a shared bookcase in a university hostel. Friends kept borrowing the same dozen books, so we turned the bookcase into a shop. Every title here has been read by someone on our team, and every blurb is written by hand.</p>
+        <p>Many of our classics are also free to read online at <a href="https://www.gutenberg.org" target="_blank" rel="noopener">Project Gutenberg</a>. Buy a copy here when you want one for the shelf.</p>
+      </div>
+      <img src="images/reading-nook.jpg" alt="Illustration of an open book resting under a reading lamp" width="360" height="300">
+    </section>
+
+    <section>
+      <h2>What we promise</h2>
+      <ul class="promises">
+        <li>No book on the shelf that we have not read.</li>
+        <li>Recycled brown-paper packaging.</li>
+        <li>A reply to every message within one day.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Delivery rates</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Delivery within Pakistan</caption>
+          <thead>
+            <tr><th scope="col">City type</th><th scope="col">Time</th><th scope="col">Cost</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Major cities</td><td>3 days</td><td>Rs. 200</td></tr>
+            <tr><td>Other cities</td><td>5 days</td><td>Rs. 300</td></tr>
+            <tr><td>Orders over Rs. 3000</td><td>3 to 5 days</td><td>Free</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="bar">
+      <p>&copy; <span id="year">2026</span> Novella Books. Made for CS-181, Assignment 3.</p>
+      <p><a href="#top">Back to the top</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Novella | Online bookshop</title>
+  <meta name="description" content="Novella is a small online bookshop for stories you keep coming back to.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="bar">
+      <a class="logo" href="index.html">Novella</a>
+      <div class="tools">
+        <button class="tool-btn" id="theme-btn" type="button">Dark mode</button>
+        <button class="tool-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      </div>
+      <nav aria-label="Main navigation">
+      <ul class="nav-list" id="nav-list">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="shop.html">Shop <span class="cart-count" id="cart-count">0</span></a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Stories you finish in one sitting, or carry for years.</h1>
+      <p class="lead">Novella is a small online bookshop. We stock a short shelf of books we have actually read, and ship each one wrapped in brown paper.</p>
+      <p class="cta">
+        <a class="btn" href="shop.html">Browse the shelf</a>
+        <a class="btn btn-ghost" href="#featured">See this week's picks</a>
+      </p>
+      <div class="shelf" role="group" aria-label="A shelf of book spines. Each one links to the shop.">
+      <a class="spine s1" href="shop.html">Dracula</a>
+      <a class="spine s2" href="shop.html">Emma</a>
+      <a class="spine s3" href="shop.html">Frankenstein</a>
+      <a class="spine s4" href="shop.html">Jane Eyre</a>
+      <a class="spine s5" href="shop.html">Moby-Dick</a>
+      <a class="spine s6" href="shop.html">Alice in Wonderland</a>
+      <a class="spine s7" href="shop.html">Dorian Gray</a>
+      <a class="spine s8" href="shop.html">Great Expectations</a>
+      <a class="spine s2" href="shop.html">Persuasion</a>
+      </div>
+    </section>
+
+    <section id="featured">
+      <h2>This week's picks</h2>
+      <p class="status" id="status">Loading books...</p>
+      <div class="grid" id="book-grid" data-limit="3"></div>
+    </section>
+
+    <section>
+      <h2>How an order works</h2>
+      <ol class="steps">
+        <li>Pick a book on the shelf and press <strong>Add to bag</strong>.</li>
+        <li>Check your bag total on the Shop page.</li>
+        <li>We pack your order within two working days.</li>
+        <li>Your parcel arrives in 3 to 5 days, tracked.</li>
+      </ol>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="bar">
+      <p>&copy; <span id="year">2026</span> Novella Books. Made for CS-181, Assignment 3.</p>
+      <p><a href="#top">Back to the top</a></p>
+    </div>
+  </footer>
+</body>
+</html>
