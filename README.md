@@ -27,6 +27,5 @@ Chrome and Firefox, plus DevTools device mode at 360px.
 
 ## Credits
 - Fonts: Young Serif and Figtree from Google Fonts
-- Images: `reading-nook.svg` drawn by me; book covers are made with CSS
+- Images: `reading-nook.jpg` drawn by me; book covers are made with CSS
 - Book blurbs written by me
-- The starting code was generated with help from an AI tool (Claude). I reviewed it and can explain every part.
