@@ -1,0 +1,10 @@
+[
+  {"id":1,"title":"Pride and Prejudice","author":"Jane Austen","category":"Romance","price":1200,"rating":5,"cover":"rose","blurb":"Elizabeth Bennet, Mr Darcy and a lot of misjudged first impressions."},
+  {"id":2,"title":"Frankenstein","author":"Mary Shelley","category":"Gothic","price":1100,"rating":4,"cover":"forest","blurb":"A student builds a creature and then refuses to take responsibility for it."},
+  {"id":3,"title":"Dracula","author":"Bram Stoker","category":"Gothic","price":1350,"rating":5,"cover":"crimson","blurb":"Told through letters and diaries, which makes the dread creep up slowly."},
+  {"id":4,"title":"Jane Eyre","author":"Charlotte Bronte","category":"Romance","price":1250,"rating":5,"cover":"plum","blurb":"An orphan with a sharp mind takes a job at a house with a locked attic."},
+  {"id":5,"title":"Moby-Dick","author":"Herman Melville","category":"Adventure","price":1500,"rating":4,"cover":"navy","blurb":"One captain, one whale, and a crew that follows him anyway."},
+  {"id":6,"title":"Alice's Adventures in Wonderland","author":"Lewis Carroll","category":"Fantasy","price":900,"rating":4,"cover":"teal","blurb":"A rabbit hole, a tea party and logic that works only on its own terms."},
+  {"id":7,"title":"The Picture of Dorian Gray","author":"Oscar Wilde","category":"Gothic","price":1050,"rating":5,"cover":"mustard","blurb":"A portrait ages while its owner stays young, and the cost keeps growing."},
+  {"id":8,"title":"Great Expectations","author":"Charles Dickens","category":"Classic","price":1400,"rating":4,"cover":"slate","blurb":"Pip receives money from an unknown patron and learns what it is worth."}
+]
