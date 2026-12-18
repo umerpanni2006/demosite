@@ -98,7 +98,7 @@ if (checkoutBtn && checkoutMsg) {
       return;
     }
     const total = books.reduce((sum, b) => sum + b.price, 0);
-    checkoutMsg.textContent = `Order placed: ${books.length} book${books.length === 1 ? "" : "s"}, total Rs. ${total}. This is a demo shop, so no payment was taken.`;
+    checkoutMsg.textContent = `Order placed: ${books.length} book${books.length === 1 ? "" : "s"}, total Rs. ${total}`;
     writeStore(CART_KEY, "[]");
     updateCartUI();
   });
