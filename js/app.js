@@ -87,6 +87,23 @@ if (clearBtn) {
   });
 }
 
+// ---------- Checkout ----------
+const checkoutBtn = $("#checkout");
+const checkoutMsg = $("#checkout-msg");
+if (checkoutBtn && checkoutMsg) {
+  checkoutBtn.addEventListener("click", () => {
+    const books = getCart().map((id) => allBooks.find((b) => b.id === id)).filter(Boolean);
+    if (books.length === 0) {
+      checkoutMsg.textContent = "Your bag is empty. Add a book first.";
+      return;
+    }
+    const total = books.reduce((sum, b) => sum + b.price, 0);
+    checkoutMsg.textContent = `Order placed: ${books.length} book${books.length === 1 ? "" : "s"}, total Rs. ${total}. This is a demo shop, so no payment was taken.`;
+    writeStore(CART_KEY, "[]");
+    updateCartUI();
+  });
+}
+
 // ---------- Load books and build cards (fetch + DOM) ----------
 const grid = $("#book-grid");
 const statusEl = $("#status");
