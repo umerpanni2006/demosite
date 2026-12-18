@@ -98,7 +98,7 @@ if (checkoutBtn && checkoutMsg) {
       return;
     }
     const total = books.reduce((sum, b) => sum + b.price, 0);
-    checkoutMsg.textContent = `Order placed: ${books.length} book${books.length === 1 ? "" : "s"}, total Rs. ${total}`;
+    checkoutMsg.textContent = `Order placed: ${books.length} book${books.length === 1 ? "" : "s"}, total Rs. ${total}. Thank You for shopping at Novella!`;
     writeStore(CART_KEY, "[]");
     updateCartUI();
   });
